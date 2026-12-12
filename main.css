@@ -18,7 +18,7 @@
     }
 }
 .info_C_Rpm7::after {
-    content:"SemataryVision" " " "7.0.1";
+    content:"Clearsmth" " " "7.0.1";
     color:var(--text-muted);
     font-size:12px;
     line-height:1.3333333333;
@@ -26,7 +26,7 @@
     font-family:var(--font-primary)
 }
 :is(.theme-dark,.theme-light):not(.platform-osx) .leading_3zSH5d::before {
-    content:"ClearVision";
+    content:"SemataryVision";
     position:static;
     margin-left:10px;
     font-size:16px;
@@ -36,7 +36,7 @@
     filter:drop-shadow(0 0 5px var(--hsl-main-color))
 }
 :is(.theme-dark,.theme-light):not(.platform-osx) .leading_3zSH5d::after {
-    content:"7.0.1";
+    content:"6.6.6";
     position:static;
     margin-top:-5px;
     margin-left:5px;
